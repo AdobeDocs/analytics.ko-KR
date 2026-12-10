@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
+source-git-commit: 3212b6e570278c2c9143306303cf9e949bc2fd52
 workflow-type: tm+mt
-source-wordcount: 1699
-ht-degree: 51%
-
+source-wordcount: '1731'
+ht-degree: 50%
 ---
-
 # 보트 규칙 이해 및 구성
 
 봇 규칙을 사용하면 알려진 스파이더 및 봇에서 생성한 트래픽을 보고서 세트에서 제거할 수 있습니다. 봇 트래픽을 제거하면 웹 사이트에서 사용자 활동을 더 정확하게 측정할 수 있습니다.
@@ -49,7 +47,7 @@ ht-degree: 51%
 
 >[!NOTE]
 >
->Adobe Experience Platform Edge Network은 봇에서 나온 것으로 식별된 히트에 레이블을 지정하는 [보트 탐지 서비스](https://experienceleague.adobe.com/docs/experience-platform/datastreams/bot-detection.html?lang=ko)를 제공합니다. Adobe Analytics에서 사용되는 보트 탐지 프로세스는 별개이며 Edge Network을 통해 도착하는 데이터에 포함된 보트 점수를 참조하지 않습니다. 그러나 두 시스템은 동일한 IAB 보트 목록을 사용합니다.
+>Adobe Experience Platform Edge Network은 Edge Network을 통해 전송된 데이터에 봇 점수를 추가하는 별도의 [봇 탐지 서비스](https://experienceleague.adobe.com/ko/docs/experience-platform/datastreams/bot-detection)를 제공합니다. Edge Network을 통해 전송된 Analytics 데이터는 두 시스템을 모두 거치지만 Analytics 보트 규칙은 보트 점수를 사용하지 않습니다. 두 시스템 모두 IAB 보트 목록을 사용할 수 있지만, 데이터 스트림 보트 탐지도 자체 규칙 및 신호 기반 탐지를 지원하므로 결과는 다를 수 있습니다. Analytics 보고에서 봇 점수를 사용하려면 [Edge Network 봇 점수 사용](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score)을 참조하십시오.
 
 ## 보트 규칙 업데이트 또는 업로드
 
