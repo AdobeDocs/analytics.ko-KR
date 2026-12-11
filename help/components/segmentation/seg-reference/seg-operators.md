@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 33%
+source-wordcount: '1387'
+ht-degree: 28%
 ---
 # 세그먼트의 비교 연산자
 
@@ -49,6 +49,18 @@ ht-degree: 33%
 
 * 세그먼트 규칙 **[!UICONTROL 페이지 이름]** **[!UICONTROL 일치]** `* product`은(는) 위의 페이지 이름과 일치합니다.
 * 하지만 규칙 **[!UICONTROL 페이지 이름]** **[!UICONTROL 일치]** `My \* product`은(는) 페이지 이름 *내* 제품*에만 일치합니다.
+
+## 세그먼트 값의 공백 {#spaces}
+
+{{release-limited-testing-section}}
+
+세그먼트는 공백을 입력한 값의 일부로 처리합니다. 여기에는 값의 시작, 중간 또는 끝에 있는 공백이 포함됩니다.
+
+* **값의 시작 또는 끝에 있는 공백**: 값의 시작 또는 끝에 있는 공백은 값의 일치 항목을 변경합니다. 예를 들어 앱 ID 차원에 값 `MyApp 1.4.2` 및 `MyApp 2.21.0`이(가) 포함되어 있고 모든 버전 1 릴리스를 제외하려고 한다고 가정해 보겠습니다.
+  * **[!UICONTROL 앱 ID]** **[!UICONTROL 에]** ` 1.`(뒤에 `1.`이(가) 없습니다. 공백은 `MyApp 1.4.2`을(를) 제외하지만 `MyApp 2.21.0`을(를) 유지합니다.
+  * **[!UICONTROL 앱 ID]** **[!UICONTROL 은(는)]** `1.`(공백 없음)을 포함하지 않습니다. `2.21.0`에 `1.`도 포함되어 있으므로 두 값을 모두 제외합니다.
+* **단어 사이의 공백**: **[!UICONTROL contains]** 연산자는 단어 사이의 공백을 포함하여 전체 값을 평가합니다. 예를 들어 **[!UICONTROL 페이지 이름]** **[!UICONTROL 포함]** `post office`은(는) *우체국 시간*&#x200B;과(와) 일치하지만 *댓글 게시* 또는 *사무실 위치*&#x200B;는 일치하지 않습니다. 여러 단어를 포함하는 항목을 일치시키려면 **[!UICONTROL 다음 중 하나 이상의 단어 포함]**&#x200B;을 사용합니다.
+* **공백만 포함하는 값**: 공백으로만 구성된 값은 다른 값과 같이 평가됩니다. 예를 들어 **[!UICONTROL 페이지 이름]** **[!UICONTROL 포함]** 단일 공백은 공백이 포함된 모든 페이지 이름과 일치합니다.
 
 ## 표준 연산자
 
