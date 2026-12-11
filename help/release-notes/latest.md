@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: bd084d995a97b27d5cdc553396ffdd220bf3a17a
+source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 27%
+source-wordcount: '2008'
+ht-degree: 24%
 ---
 # 최신 Adobe Analytics 릴리스 정보 (2026년 10월~12월)
 
@@ -61,25 +61,27 @@ ht-degree: 27%
 | **Data Warehouse 보고서의 분류 데이터 개선**<br/> 이제 Data Warehouse 보고서에서 분류 데이터가 더 정확합니다. 이러한 개선 사항을 통해 Data Warehouse 보고서에서 다음과 같은 차이점을 발견할 수 있습니다.<ul><li>**이전에 분류 값을 보았던 빈 값**: 분류 세트에서 분류 값을 삭제하면 이제 Data Warehouse에 공백이 올바르게 표시됩니다. 이전에는 삭제된 분류 값이 이후 보고서에 계속 나타날 수 있었습니다.</li><li>**전체 분류 값 추가**: 경우에 따라 Data Warehouse은 이전에 여러 다른 분류 값 중 하나만 표시했습니다. 이제 Data Warehouse에 각 값이 표시됩니다.</li><li>**Analysis Workspace에서 분류 값이 다르게 표시될 수 있습니다(일반적이지 않음)**: Analysis Workspace은 연결된 모든 분류 값을 표시할 수 있지만 Data Warehouse은 단일 값을 표시합니다. 그 결과 Data Warehouse과 Analysis Workspace 간에 분류 값이 다를 수 있습니다.</li></ul><p>자세한 내용은 [Data Warehouse의 분류 차원](/help/export/data-warehouse/component-support.md#classifications)을 참조하십시오.</p> | 2026년 10월 14일 | 2027년 1월 |
 | **Data Warehouse 세그먼트의 공간 처리 개선**<br/> Analysis Workspace과 더 가깝게 정렬하기 위해 이제 Data Warehouse은 세그먼트 값의 공간을 유지합니다. 여기에는 값의 시작, 중간 또는 끝에 있는 공백이 포함됩니다.<p>이전에는 Data Warehouse에서 공백을 다음과 같이 처리했습니다.</p><ul><li>세그먼트 값의 시작과 끝에 있는 공백이 제거되었습니다.</li><li>단어 사이의 공백은 &quot;포함&quot; 연산자에 대한 구분 기호로 처리되었으므로 각 단어는 별도의 값으로 평가되었습니다.</li><li>&quot;포함&quot; 연산자에 대해 공백만 포함된 값이 무시되었습니다.</li></ul><p>이 변경의 결과로, 세그먼트를 사용하는 일부 Data Warehouse 보고서는 다른 결과를 반환할 수 있습니다. 세그먼트에서 공백이 포함된 값을 사용하는 경우 해당 보고서가 예상한 결과를 반환하는지 확인하십시오.</p><p>자세한 내용은 [세그먼트 값의 공백](/help/components/segmentation/seg-reference/seg-operators.md#spaces)을 참조하십시오.</p> | | 2027년 1월 4일 |
 | **Adobe Brand Visibility 통합**<br/> AI 기반 검색이 실제 웹 사이트 참여 및 비즈니스 성과로 이어지는 방식을 측정할 수 있도록 Adobe Brand Visibility을 조직의 Adobe Analytics 데이터와 연결합니다.<p>(설명서 링크는 추후 제공됩니다.)</p> | | TBD <br/>(원래 2026년 10월로 계획됨) |
-| **CX Enterprise Coworker: 공동 작업자 채팅에서 Adobe Analytics 데이터 분석** <br/>Adobe CX Enterprise Coworker 채팅에서 이전에 Analysis Workspace에서만 가능했던 고급 데이터 분석을 수행할 수 있습니다. 동료 채팅은 Adobe Analytics 보고서 세트의 데이터에 액세스하여 해당 데이터를 탐색하고 자연어 프롬프트에 대한 답변을 얻을 수 있습니다.<p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [동료 채팅을 사용하여 데이터 분석](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/analytics-overview)을 참조하십시오.</p> | 2026년 10월 2일 | 2026년 10월 29일<p>(원래 2026년 9월 25일로 계획됨)</p> |
-| **CX Enterprise Coworker: Adobe Analytics 데이터에 대한 근본 원인 분석**<br/>&#x200B;동료 채팅에서 이제 지표가 변경되었다는 보고만 하지 않고 변경된 이유를 Adobe Analytics 보고서 세트에서 조사할 수 있습니다. 알려진 기간 동안 알려진 지표의 변경 사항에 대해 질문합니다(예: &quot;화요일에 매출이 급증한 이유는 무엇입니까?&quot;). Coworker Chat은 변경에 기여한 차원과 세그먼트를 표시합니다.<p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [비즈니스 성과 개요](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance)를 참조하십시오.</p> | 2026년 10월 13일 | 2026년 10월 29일 |
-| **CX Enterprise Coworker: Analysis Workspace에서 시각화 열기**<br/>&#x200B;공동 작업자 채팅이 Adobe Analytics 데이터에서 시각화를 만들 때 이제 더 심층적인 분석과 더 세분화된 제어를 위해 새로운 Analysis Workspace 프로젝트에서 이를 열 수 있습니다. <p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [Analysis Workspace에서 시각화 열기](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/analytics-chat#open-a-visualization-in-analysis-workspace)를 참조하십시오.</p> | 2026년 10월 13일 | 2026년 10월 29일 |
-| **CX Enterprise Coworker: Customer Journey Analytics으로 프로젝트 마이그레이션**<br/>&#x200B;이제 Coworker를 사용하여 Adobe Analytics 프로젝트 및 관련 구성 요소를 Customer Journey Analytics으로 마이그레이션할 수 있습니다. 공동 작업자는 프로젝트의 차원과 지표가 Customer Journey Analytics 데이터 보기에 매핑되어 있는지 확인하고 매핑되지 않은 차원은 매핑하도록 도와준 다음 Customer Journey Analytics에서 프로젝트를 다시 만듭니다. [!UICONTROL 구성 요소 마이그레이션] 권한이 있는 사용자는 관리자가 아니더라도 Coworker를 사용하여 프로젝트를 마이그레이션할 수 있습니다. <p>이전에는 Adobe Analytics 사용자 인터페이스 또는 Adobe Analytics 2.0 API를 통해서만 프로젝트를 마이그레이션할 수 있었습니다.</p><p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [Coworker를 사용하여 Adobe Analytics 프로젝트를 Customer Journey Analytics으로 마이그레이션](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/migrate-projects-aa-cja)을 참조하십시오.</p> | 2026년 10월 26일 | 2026년 10월 29일 |
+| **CX Enterprise Coworker: 공동 작업자 채팅에서 Adobe Analytics 데이터 분석** <br/>Adobe CX Enterprise Coworker 채팅에서 이전에 Analysis Workspace에서만 가능했던 고급 데이터 분석을 수행할 수 있습니다. 동료 채팅은 Adobe Analytics 보고서 세트의 데이터에 액세스하여 해당 데이터를 탐색하고 자연어 프롬프트에 대한 답변을 얻을 수 있습니다.<p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [동료 채팅을 사용하여 데이터 분석](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-overview)을 참조하십시오.</p> | 2026년 10월 2일 | 2026년 10월 29일<p>(원래 2026년 9월 25일로 계획됨)</p> |
+| **CX Enterprise Coworker: Adobe Analytics 데이터에 대한 근본 원인 분석**<br/>&#x200B;동료 채팅에서 이제 지표가 변경되었다는 보고만 하지 않고 변경된 이유를 Adobe Analytics 보고서 세트에서 조사할 수 있습니다. 알려진 기간 동안 알려진 지표의 변경 사항에 대해 질문합니다(예: &quot;화요일에 매출이 급증한 이유는 무엇입니까?&quot;). Coworker Chat은 변경에 기여한 차원과 세그먼트를 표시합니다.<p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [비즈니스 성과 개요](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/business-performance/business-performance)를 참조하십시오.</p> | 2026년 10월 13일 | 2026년 10월 29일 |
+| **CX Enterprise Coworker: Analysis Workspace에서 시각화 열기**<br/>&#x200B;공동 작업자 채팅이 Adobe Analytics 데이터에서 시각화를 만들 때 이제 더 심층적인 분석과 더 세분화된 제어를 위해 새로운 Analysis Workspace 프로젝트에서 이를 열 수 있습니다. <p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [Analysis Workspace에서 시각화 열기](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-chat#open-a-visualization-in-analysis-workspace)를 참조하십시오.</p> | 2026년 10월 13일 | 2026년 10월 29일 |
+| **CX Enterprise Coworker: Customer Journey Analytics으로 프로젝트 마이그레이션**<br/>&#x200B;이제 Coworker를 사용하여 Adobe Analytics 프로젝트 및 관련 구성 요소를 Customer Journey Analytics으로 마이그레이션할 수 있습니다. 공동 작업자는 프로젝트의 차원과 지표가 Customer Journey Analytics 데이터 보기에 매핑되어 있는지 확인하고 매핑되지 않은 차원은 매핑하도록 도와준 다음 Customer Journey Analytics에서 프로젝트를 다시 만듭니다. [!UICONTROL 구성 요소 마이그레이션] 권한이 있는 사용자는 관리자가 아니더라도 Coworker를 사용하여 프로젝트를 마이그레이션할 수 있습니다. <p>이전에는 Adobe Analytics 사용자 인터페이스 또는 Adobe Analytics 2.0 API를 통해서만 프로젝트를 마이그레이션할 수 있었습니다.</p><p>자세한 내용은 Adobe CX Enterprise Coworker 설명서에서 [Coworker를 사용하여 Adobe Analytics 프로젝트를 Customer Journey Analytics으로 마이그레이션](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/intelligent-implementation-and-administration/migrate-projects-aa-cja)을 참조하십시오.</p> | 2026년 10월 26일 | 2026년 10월 29일 |
 
 ### Adobe Analytics의 수정 사항
 
-**Activity Map**: AN-494609, AN-493182
-**Analysis Workspace**: AN-495340, AN-494789, AN-493307, AN-468900
-**분류**: AN-498043, AN-496619, AN-496468, AN-496217, AN-496133, AN-495567, AN-494651, AN-494345, AN-494312, AN-494261, AN-493645, AN-493507, AN-493336, AN-492869, AN-492812, AN-492751, AN-492750, AN-492741, AN-491032, AN-490802, AN-490796 467849
-**데이터 피드 및 Data Warehouse**: AN-494937, AN-493065, AN-489796, AN-479109
-**마이그레이션**: AN-489850, AN-468014
-**내보내기**: AN-494337, AN-486563
-**Report Builder**: AN-496602, AN-494224, AN-493737, AN-493508, AN-493505, AN-492806, AN-468981, AN-454376
-**보고**: AN-493637, AN-461260
-**보고서 세트**: AN-496773, AN-495227, AN-494981, AN-494372, AN-494370, AN-493629
-**예약된 보고서**: AN-491103
-**세분화**:
-**기타**: AN-496398, AN-494453, AN-492494
+<!--This is currently through Dec 11 @3:24pm-->
+
+**Activity Map**: AN-510096, AN-503091, AN-496222, AN-493863, AN-494351
+**Analysis Workspace**: AN-512027, AN-506723, AN-509075, AN-509084, AN-506166, AN-503554, AN-504059, AN-504714, AN-503131, AN-503120, AN-497754, AN-496202, AN-496176, AN-499785, AN-492837, AN-493675, AN-514215, AN-514246, AN-514354, AN-468343, AN-454991, AN-468242 467910 510057
+**분류**: AN-512607, AN-506741, AN-508162, AN-507906, AN-507909, AN-508517, AN-506222, AN-500535, AN-504169, AN-504585, AN-503092, AN-502917, AN-501788, AN-501783, AN-503575, AN-503860, AN-503165, AN-500962, AN-498807, AN-496198, AN-495622, AN-495205, AN-495819, AN-495341, AN-499745, AN-496967, AN-490948, AN-493498, an-498821, an-498768, an AN-498556, AN-510527, AN-509709, AN-506799, AN-512661, AN-498926, AN-496836, AN-467069, AN-466014, AN-493538, AN-406222, AN-349920, AN-510479, AN-514768, AN-504243, AN-512641, AN-514649, AN-496741, AN-406130, AN-, AN-
+**데이터 피드 및 Data Warehouse**: AN-518742, AN-512188, AN-509486, AN-506156, AN-507875, AN-508572, AN-503189, AN-504152, AN-504273, AN-494765, AN-511676, AN-514109, AN-510039, AN-517925, AN-514104, AN-514133, AN-435001, AN-438439, AN-441914, AN-512233, AN-504171 502897 503551
+**마이그레이션**: AN-504339, AN-505417
+**내보내기**: AN-505906, AN-502102, AN-497063
+**Report Builder**: AN-507040, AN-503623, AN-498671, AN-496203, AN-495591, AN-499565, AN-499494, AN-502100, AN-513348, AN-452887, AN-441864, AN-377504
+**보고**: AN-497784, AN-502251, AN-498998, AN-493268, AN-494748, AN-451383, AN-519210
+**보고서 세트**: AN-512625, AN-506697, AN-495181, AN-499750, AN-510645, AN-502121, AN-466966
+**예약된 보고서**: AN-512029, AN-498635, AN-494373, AN-493900
+**세그먼테이션**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
+**기타**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399 510733
 
 ### 서비스 종료(EOL) 알림 {#eol}
 
@@ -102,7 +104,7 @@ AppMeasurement 릴리스에 대한 최신 업데이트는 [AppMeasurement 릴리
 >[!MORELIKETHIS]
 >
 >* [2026년 이전 릴리스 정보](/help/release-notes/2026.md)
->* [Customer Journey Analytics 릴리스 정보](https://experienceleague.adobe.com/docs/analytics-platform/using/releases/latest.html?lang=ko)
+>* [Customer Journey Analytics 릴리스 정보](https://experienceleague.adobe.com/docs/analytics-platform/using/releases/latest.html)
 >* [스트리밍 미디어 서비스 릴리스 정보](https://experienceleague.adobe.com/ko/docs/media-analytics/using/release-notes/release-notes)
->* [Adobe CX Enterprise 제품](https://business.adobe.com/kr/products/adobe-experience-cloud-products.html)의 최신 릴리스 업데이트
+>* [Adobe CX Enterprise 제품](https://business.adobe.com/products/adobe-experience-cloud-products.html)의 최신 릴리스 업데이트
 
