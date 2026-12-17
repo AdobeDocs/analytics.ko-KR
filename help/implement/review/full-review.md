@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Implementation
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 73%
+source-wordcount: '399'
+ht-degree: 70%
 ---
 # 전체 검토 (연 2회 구현 검토)
 
@@ -45,14 +45,14 @@ ht-degree: 73%
 
 ## &#x200B;1. 구현이 비즈니스 요구 사항에 부합하는지 확인합니다.
 
-변화하는 비즈니스 요구 사항을 검토하려면 비즈니스 소유자 및/또는 분석가와 만나보십시오. 구현에서 현재 충족되지 않는 요구 사항이나 측정 기회에 대해 KPI 및 측정 계획을 업데이트하는 방법을 알아봅니다. [BRD 및 SDR](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=ko#implementation)에 변경 내용을 기록해야 합니다.
+변화하는 비즈니스 요구 사항을 검토하려면 비즈니스 소유자 및/또는 분석가와 만나보십시오. 구현에서 현재 충족되지 않는 요구 사항이나 측정 기회에 대해 KPI 및 측정 계획을 업데이트하는 방법을 알아봅니다. [BRD 및 SDR](https://experienceleague.adobe.com/ko/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document)에 변경 내용을 기록해야 합니다.
 
 ## &#x200B;2. 지표와 변수가 계속 제대로 작동하는지 확인하십시오
 
 비즈니스에 중요한 순서대로 모든 지표와 변수를 간단히 검토하여 데이터가 올바르게 수집되는지 확인합니다. 가장 중요한 지표 및 변수 ([상위 5개의 KPI](/help/implement/review/define-kpis.md#review)와 연관된 지표 및 변수)로 시작합니다. 다음 작업을 수행하십시오.
 
 * 대시보드를 만들어 지표와 변수의 월별 트렌드 보기를 보거나 각 요소에 대해 [경고](/help/components/alerts/alerts-overview.md)를 설정하여 예상한 데이터를 얻고 데이터가 정확한지 확인할 수 있습니다. 불일치가 발견되면 데이터 레이어, 태그 관리자 규칙 및 처리 규칙을 검토하여 그 이유를 확인하십시오.
-* 지표 및 변수의 광범위한 트렌드를 모니터링하려면 [Analytics 상태 대시보드](https://assets.adobe.com/public/8ff304bb-18e0-434b-54d1-39199422ba1c)를 다시 실행하십시오.
+* 지표 및 변수의 광범위한 트렌드를 모니터링하려면 [Analytics 상태 대시보드](https://adobe.ly/aahealth)를 다시 실행하십시오.
 
 필요하지 않은 지표 및 변수로 구현을 활성화하지 마십시오. 비즈니스에서 더 이상 필요로 하거나 사용하지 않는 지표 또는 변수를 비활성화합니다. 삭제하거나 나중에 재사용할 수 있습니다.
 
