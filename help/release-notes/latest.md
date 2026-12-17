@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
+source-git-commit: 63fd2c99dcb3dd4abc07c1a49ce7cae813c5d929
 workflow-type: tm+mt
-source-wordcount: '2008'
-ht-degree: 24%
+source-wordcount: '2173'
+ht-degree: 23%
 ---
 # 최신 Adobe Analytics 릴리스 정보 (2026년 10월~12월)
 
-**마지막 업데이트**: 2026년 12월 11일
+**마지막 업데이트**: 2026년 12월 16일
 
 이 릴리스 정보는 2026년 10월 릴리스 기간을 다룹니다. Adobe Analytics 릴리스는 기능 배포에 대한 보다 확장 가능한 단계별 접근 방식을 고려하는 [연속 게재 모델](releases.md)에서 작동합니다. 따라서 이들 릴리스 정보는 월별로 여러 차례 업데이트됩니다. 이들 릴리스 정보를 정기적으로 확인하십시오.
 
@@ -82,6 +82,12 @@ ht-degree: 24%
 **예약된 보고서**: AN-512029, AN-498635, AN-494373, AN-493900
 **세그먼테이션**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
 **기타**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399 510733
+
+### Adobe Analytics 관리자에 대한 중요 공지 {#admin}
+
+| 공지 | 추가 또는 업데이트 일자 | 설명 |
+| --- | --- | --- |
+| **데이터 피드의 DMA 데이터에 대한 변경 예정** | 2026년 12월 15일 | Nielsen은 데이터 피드와 관련된 DMA(Designated Market Area) 데이터에 대한 라이선스 약관을 업데이트했습니다. **2027년 3월 31일**&#x200B;부터 데이터 피드의 `geo_dma` 및 `m_geo_dma` 열은 Nielsen과 직접 라이선스 계약을 맺은 조직에 대해서만 채워집니다. 다른 모든 조직의 경우 기존 피드 구성이 계속 작동하도록 이러한 열이 데이터 피드에 남아 있지만 새로 배달된 파일에 빈 문자열(`""`)이 포함되어 있습니다.<p>이 변경 사항은 Analysis Workspace, Data Warehouse 또는 예약된 보고서의 DMA 데이터에는 영향을 주지 않습니다. 2027년 3월 31일 이전에 게재된 데이터 피드 파일은 변경되지 않습니다.</p><p>조직에서 데이터 피드의 DMA 데이터를 사용하는 경우, 2027년 3월 31일 이전에 Nielsen 라이선스 프로세스를 시작하여 중단을 방지하십시오.</p><p>Nielsen 라이선스를 받은 후 조직에 대해 DMA 데이터를 활성화하는 방법 등 자세한 내용은 [데이터 피드의 DMA 데이터](/help/export/analytics-data-feed/c-df-contents/dma-data.md)를 참조하십시오.</p> |
 
 ### 서비스 종료(EOL) 알림 {#eol}
 
