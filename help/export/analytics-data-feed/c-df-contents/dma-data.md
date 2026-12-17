@@ -63,7 +63,7 @@ Nielsen은 데이터 피드와 관련된 DMA(Designated Market Area) 데이터�
 
 ### 3단계: Adobe으로 Nielsen 라이선스 확인
 
-Nielsen과의 계약이 체결되면 [고객 지원 센터에 문의](https://experienceleague.adobe.com/?support-solution=Analytics#support)합니다. 그런 다음 Adobe에서 조직에 대해 DMA 데이터를 활성화할 수 있습니다.
+Nielsen과의 계약이 체결되면 [고객 지원 센터에 문의](https://experienceleague.adobe.com/ko?support-solution=Analytics#support)합니다. 그런 다음 Adobe에서 조직에 대해 DMA 데이터를 활성화할 수 있습니다.
 
 DMA 데이터가 활성화되면 새로 배달된 데이터 피드 파일에서 `geo_dma` 및 `m_geo_dma` 열이 계속 채워집니다.
 
